@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+<!--header-->
+   <div class="">
+    <div class="bg-[#0DA487] flex justify-around gap-4 h-10 w-full h">
+      <div class="flex">
+      <div class="flex hidden md:hidden lg:block text-white"><h2 class="ml-4 lg:ml-16">Some thing you love is on sale! </h2>
+      <a href="#">Buy Now !</a>
+      </div>
+      </div> 
+      <!--Countries and currency-->
+    <div class="flex justify-center items-center gap-4">
+    <div class="flex gap-4">
+      <img src="/united-states.png" alt="" class="h-8 w-8">
+        <select class="focus:outline-none bg-[#0DA487] text-white">
+          <option selected disabled>
+
+           <p>English</p>
+          </option>
+          <option>
+            <img src="/united-kingdom.png" alt="united"><p>English</p>
+          </option>
+          <option>
+            <img src="/icons8-germany-48.png" alt="germany"><p>Germany</p>
+          </option>
+          <option>
+            <img src="/icons8-turkey-48.png" alt="turkey"><p>Turki</p>
+          </option>
+        </select>
+    </div>
+    <div class="h- w-8">
+        <select class="focus:outline-none  flex justify-center items-center bg-[#0DA487] text-white">
+      
+        <option selected >USD</option>
+        <option>AUD</option>
+        <option>EUR</option>
+        <option>CNY</option>
+    </select>
+    </div>
+    </div>  
+    </div>
+   
+    <!--header and logo-->
+   <div class="flex ml-4 mt-4 lg:ml-16 lg:w-full">
+    <!--div combining 3 at phone size-->
+    <div class="flex gap-[6rem] mx-auto mr-6 md:gap-2 md:ml-4">
+      <!--menubar-->
+      <div class="block md:block lg:hidden">
+        <img src="/icons8-menu-48.png" alt="menu" class="h-6 w-6">
+      </div>
+      <!--logo-->
+      <div class="h-[2rem] w-[8rem]">
+        <img src="/logo.png" alt="logo">
+      </div>
+    <!--conatct icon-->
+    <div class="flex h-6 md:hidden">
+      <img src="/icons8-user-50.png" alt="user">
+    </div>
+    </div>
+
+      <!--your location-->
+      <div class="flex gap-8">
+
+      <div class="hidden bolder-4 bolder-gray-500 md:flex md:block md:border-black md:px-4 md:py-2 lg:flex lg:justify-center items-center lg:gap-4">
+         <img src="/icons8-location-50.png" alt="location" class="flex justify-center h-6">
+         <p class="text-[#0DA694]">Your location</p>
+         <img src="/icons8-chevron-down-50.png" alt="chevrondown" class="flex justify-center items-center h-4 w-4">
+      </div>
+      <!--searchbar-->
+      <div class="hidden md:hidden lg:flex lg:bg-blue-300 border-2 rounded-sm border-gray-400 rounded-lg">
+        <input type="text" placeholder="I'm searching for" class="px-32"></input>
+        <div class="flex justify-center items-center w-15 h-15 bg-[#FFA53B]">
+        <img src="/icons8-search-30.png" alt="iconsearch" class="px-4 py-[1rem] hidden md:block">
+        </div>
+      </div>
+      </div>
+      <!--icons-->
+    <div class="hidden md:flex md:ml-16 md:gap-1 md:wrap lg:flex items-center lg:ml-16 gap-1">
+     <img src="/icons8-search-30.png" alt="iconsearch" class="sm:hidden md:block lg:hidden">  
+     <img src="/icons8-call-24.png" alt="iconscall">   
+     <img src="/icons8-vertical-line-50.png" alt="vertical">
+     <img src="/icons8-heart-50.png" alt="heart" class="w-6">
+    <img src="/icons8-vertical-line-50.png" alt="vertical">
+    <div flex relative>
+    <p class="absolute bg-red-400 mb-2 ml-[1rem] px-2 py-1px">2</p>
+    <img src="/icons8-shopping-cart-32.png" alt="shopping" class="relative">
+    </div>
+    <img src="/icons8-vertical-line-50.png" alt="vertical">
+    <i class="fa-regular fa-user"></i>
+  </div>
+</div>
+
+    
+<!--all categories-->
+<div class="hidden mt-4 md:block lg:block lg:mx-20 lg:flex">
+  <div class="flex bg-[#0DA487] w-1/5 px-2 py-2 gap-4">
+    <i class="fa-solid fa-align-left text-white text-2xl"></i>
+    <p class="text-2xl text-bold text-white">All categories</p>
+  </div>
+  <!--home ans prices ...-->
+  <div class="flex gap-4 ml-16 text-gray-700">
+     <div class="flex gap-2 justify-center items-center">
+      <p class="text-lg text-bold">Home</p>
+      <img src="/icons8-dropdown-50.png" alt="" class="h-4">
+     </div>
+     <div class="flex gap-2 justify-center items-center">
+       <p>Shop</p>
+      <img src="/icons8-dropdown-50.png" alt="" class="h-4">     
+     </div>
+     <div class="flex gap-2 justify-center items-center">
+       <p>Product</p>
+      <img src="/icons8-dropdown-50.png" alt="" class="h-4">     
+     </div>
+     <div class="flex gap-2 justify-center items-center">
+       <p>Mega Menu</p>
+      <img src="/icons8-dropdown-50.png" alt="" class="h-4">     
+     </div>
+     <div class="flex gap-2 justify-center items-center">
+       <p>Blog</p>
+      <img src="/icons8-dropdown-50.png" alt="" class="h-4">     
+     </div>
+     <div class="flex gap-2 justify-center items-center">
+       <p>Pages</p>
+      <img src="/icons8-dropdown-50.png" alt="" class="h-4">     
+     </div>
+    <div class="flex gap-2 justify-center items-center">
+      <p>Seller</p>
+      <img src="/icons8-dropdown-50.png" alt="" class="h-4">      
+     </div>
+
+     <div class="px-4 py-2 bg-gray-200 ml-8">
+       <img src="/icons8-flash-48.png" alt="" class="">
+     </div>
+  </div>
+</div>
+    <!--All sections-->
+<div class="mt-4 grid grid-cols-1 lg:grid-cols-[2fr_1fr] gap-4 lg:h-[500px]">
+
+  <!-- Section 1 -->
+  <div class="relative h-full">
+    <img src="/1.jpg" alt="" class="w-full h-full object-cover rounded-2xl">
+
+    <!-- Exclusive Offer -->
+    <div class="absolute inset-0 flex flex-col justify-center px-4 md:px-8 lg:px-10 gap-6">
+
+      <div class="flex gap-4 items-center">
+        <p class="text-gray-600">Exclusive offer</p>
+        <p class="text-red-500 bg-red-200 rounded-2xl px-4 py-2">
+          30% Off
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-2">
+        <p class="text-2xl md:text-3xl lg:text-4xl text-gray-700">
+          Stay home & delivered your
+        </p>
+        <p class="text-2xl md:text-3xl lg:text-4xl text-[#0DA487]">
+          Daily Needs
+        </p>
+        <p class="text-gray-600">Vegetables contain many vitamins and minerals<br> that are good for your health.</p>
+      </div>
+       <div class="relative py-2 px-8 ml-8 mx-auto bg-red-500">
+        <button class="text-white">Shop Now →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section 2 -->
+  <div class="flex flex-col gap-4 h-full">
+
+    <div class="relative flex-col gap-4">
+      <img src="/2.jpg" alt="" class="w-full h-full object-cover rounded-2xl">
+      <div class="absolute flex flex-col justify-start px-8 inset-0 ">
+      <div class="flex py-4 gap-4">
+        <p class="text-red-500 text-red text-4xl">45%</p>
+        <p>OFF</p>
+      </div>
+      <div class="flex flex-col gap-2">
+      <p class="text-[#0DA487] text-2xl">Nut Collection</p>
+      <p>We deliver organic vegetables & fruits</p>
+      </div>
+      <div class="relative py-2 px-4 mt-4 bg-gray-200 mx-auto ml-6">
+        <button class="text-black text-bold">Shop Now →</button>
+      </div>
+    </div>
+  </div>
+
+    <div class="flex">
+      <img src="/2 (1).jpg" alt=""class="w-full h-full object-cover rounded-2xl">
+    </div>
+
+  </div>
+
+</div>
+    
+
+   </div>
+</body>
+</html>
